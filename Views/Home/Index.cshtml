@@ -1,0 +1,53 @@
+﻿@model t1formularioweb.Models.Player
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro LOL</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        input, select { padding: 8px; width: 250px; }
+        .error { color: red; font-size: 14px; }
+        .btn { padding: 8px 15px; background: #4c82af; color: white; border: none; cursor: pointer; }
+        .btn:hover { background: #4c82af; }
+    </style>
+</head>
+<body>
+    <h2>Registro de Jugadores LOL</h2>
+
+    <form asp-action="Index" method="post">
+        <div class="form-group">
+            <label asp-for="Nombre">Nombre:</label>
+            <input asp-for="Nombre" placeholder="nombre">
+            <span asp-validation-for="Nombre" class="error"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Edad">Edad:</label>
+            <input asp-for="Edad" type="number" placeholder="edad">
+            <span asp-validation-for="Edad" class="error"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="FrecuenciaJuego">Frecuencia de Juego:</label>
+            <select asp-for="FrecuenciaJuego">
+                <option value="">-- Seleccione --</option>
+                <option value="Diario">Diario</option>
+                <option value="Semanal">Semanal</option>
+                <option value="Mensual">Mensual</option>
+            </select>
+            <span asp-validation-for="FrecuenciaJuego" class="error"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="AniosJuego">Años Jugando LOL:</label>
+            <input asp-for="AniosJuego" type="number" placeholder="años">
+            <span asp-validation-for="AniosJuego" class="error"></span>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+</body>
+</html>

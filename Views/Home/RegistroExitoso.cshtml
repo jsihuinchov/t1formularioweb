@@ -1,0 +1,27 @@
+@model t1formularioweb.Models.Player
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro Exitoso</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .success { color: green; font-size: 18px; margin-bottom: 20px; }
+        .details { margin: 20px 0; padding: 10px; border: 1px solid #ddd; width: 300px; }
+        .back-btn { display: inline-block; margin-top: 15px; padding: 8px 15px; background: #2196F3; color: white; text-decoration: none; }
+        .back-btn:hover { background: #0b7dda; }
+    </style>
+</head>
+<body>
+    <div class="success">@ViewBag.Mensaje</div>
+    
+    <div class="details">
+        <p>Detalles del Registro:</p>
+        <p><strong>Nombre:</strong> @Model.Nombre</p>
+        <p><strong>Edad:</strong> @Model.Edad años</p>
+        <p><strong>Frecuencia:</strong> @Model.FrecuenciaJuego</p>
+        <p><strong>Años Jugando:</strong> @Model.AniosJuego años</p>
+    </div>
+
+</body>
+</html>
